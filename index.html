@@ -9,14 +9,15 @@
   <meta property="og:image" content="https://rpanotepad.com/assets/workspace.png">
   <link rel="canonical" href="https://rpanotepad.com/">
   <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=app-theme-1">
   <title>RPA Notepad — Teach a task. Replay it with oversight.</title>
+<script src="site-theme.js?v=1"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap top">
     <a href="./" class="brand"><img src="assets/icon.png" alt="" width="36" height="36">RPA Notepad</a>
-    <nav aria-label="Main"><a href="#features">Features</a><a href="https://devnotepads.com/">DevNotepads</a></nav>
+    <nav aria-label="Main"><a href="#features">Features</a><a href="https://devnotepads.com/">DevNotepads</a><label class="site-theme" hidden>Theme <select aria-label="Colour theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label></nav>
   </header>
   <main id="main">
     <section class="hero">
@@ -25,11 +26,11 @@
         <h1>Teach a task. Replay it with oversight.</h1>
         <p class="intro">Turn repeatable Windows tasks into workflows you can review, run and inspect from one desktop workspace.</p>
         <a class="button" href="#features">Explore features</a>
-        <figure><img src="assets/workspace.png" alt="RPA Notepad workflow designer with a sequence of Windows automation steps" fetchpriority="high"></figure>
+        <figure><picture><source media="(prefers-color-scheme: dark)" srcset="assets/workspace.png"><img src="assets/workspace-light.webp" alt="RPA Notepad tasks workspace" fetchpriority="high" data-dark-src data-light-alt="RPA Notepad tasks workspace" data-dark-alt="RPA Notepad workflow designer"></picture></figure>
       </div>
     </section>
     <section class="wrap features" id="features" aria-label="App features">
-      <div class="split"><div><h2>Teach and review</h2><p>Capture a sequence in a Windows application and review its steps before replaying it. Use the workflow designer to organise the actions you want to repeat.</p></div><img src="assets/detail.png" alt="The Teach and Replay workspace in RPA Notepad" loading="lazy"></div>
+      <div class="split"><div><h2>Teach and review</h2><p>Capture a sequence in a Windows application and review its steps before replaying it. Use the workflow designer to organise the actions you want to repeat.</p></div><img data-only-theme="dark" src="assets/detail.png" alt="The Teach and Replay workspace in RPA Notepad" loading="lazy"></div>
       <div class="pair"><article><h2>Inspect every run</h2><p>Follow the current step during a run. Use the execution history and debugger to review outcomes, observations and evidence.</p></article><article><h2>Set the boundaries</h2><p>Limit workflows to the applications and paths you allow. Deterministic workflows run locally, and AI provider connections are optional.</p></article></div>
     </section>
   </main>
