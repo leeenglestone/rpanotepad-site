@@ -52,12 +52,28 @@ figure img { width: 100%; }
 [data-theme="dark"] { color-scheme: dark; }
 [data-theme="dark"] [data-only-theme="light"],
 [data-theme="light"] [data-only-theme="dark"] { display: none; }
+@media (max-width: 48rem) {
+  header nav { flex-wrap: wrap; }
+}
+
+.screenshots { padding-bottom: clamp(3rem, 7vw, 5.5rem); scroll-margin-top: 2rem; }
+.gallery-intro { color: var(--muted); max-width: 42rem; margin-bottom: 2rem; }
+.screenshot-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.screenshot-card { margin: 0; border: 1px solid light-dark(#cdd9e6, #344557); border-radius: .75rem; background: light-dark(#fff, #151f2c); }
+.screenshot-card .screenshot-trigger { padding: .65rem; background: light-dark(#e8eef5, #101722); }
+.screenshot-card img { width: 100%; aspect-ratio: 1526 / 923; object-fit: contain; }
+.screenshot-card figcaption { padding: 1.2rem; }
+.screenshot-card h3 { margin: 0; font-size: 1.25rem; line-height: 1.3; }
+.screenshot-card p { margin: .6rem 0 0; color: var(--muted); }
+.screenshot-card a:focus-visible { outline-offset: -4px; }
+@media (max-width: 43rem) {
+  .screenshot-grid { grid-template-columns: 1fr; }
+  .top { flex-wrap: wrap; padding-block: 1rem; }
+}
+
 .site-theme { display: inline-flex; align-items: center; gap: .46rem; min-height: 2.35rem; padding: .25rem .15rem; font: inherit; font-size: .875rem; font-weight: 650; white-space: nowrap; color: inherit; background: transparent; border: 0; cursor: pointer; }
 .site-theme[hidden] { display: none; }
 .site-theme:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: .25rem; }
 .site-theme .theme-track { display: inline-flex; align-items: center; width: 1.95rem; height: 1.1rem; padding: .12rem; border: 1px solid currentColor; border-radius: 1rem; }
 .site-theme .theme-track::before { content: ""; width: .69rem; height: .69rem; border-radius: 50%; background: currentColor; }
 .site-theme[aria-checked="true"] .theme-track::before { margin-inline-start: auto; }
-@media (max-width: 48rem) {
-  header nav { flex-wrap: wrap; }
-}
